@@ -1,0 +1,9 @@
+metric,value
+model_version,earliest_365d_v1
+train_start,2021-12-31 16:00:00
+train_end,2022-12-31 16:00:00
+train_days,365
+data_path,ETH_USDT_5m.feather
+train_rows,105121
+train_events,17479
+model_file,meta_model.joblib
